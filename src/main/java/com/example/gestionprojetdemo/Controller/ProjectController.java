@@ -3,13 +3,17 @@ package com.example.gestionprojetdemo.Controller;
 
 import com.example.gestionprojetdemo.Entities.Projet;
 import com.example.gestionprojetdemo.Services.ProjetService;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
 @RestController
 @RequestMapping("/projects")
+@CrossOrigin("*")
     public class ProjectController {
+
+    @Autowired
     private ProjetService projetService;
 
         @PostMapping("/saveprojet")

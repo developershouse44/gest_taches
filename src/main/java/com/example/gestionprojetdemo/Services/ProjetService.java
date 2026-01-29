@@ -2,10 +2,16 @@ package com.example.gestionprojetdemo.Services;
 
 import com.example.gestionprojetdemo.Entities.Projet;
 import com.example.gestionprojetdemo.Repository.ProjetRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 
+
+
+@Service
 public class ProjetService {
+@Autowired
 private ProjetRepository projetRepository;
      public ProjetService(ProjetRepository projetRepository)
          {
@@ -13,7 +19,8 @@ private ProjetRepository projetRepository;
          }
 public Projet saveprojet(Projet projet)
 {
-    return projetRepository.save(projet);
+    this.projetRepository.save(projet);
+    return projet;
 }
 public List<Projet> GetAll()
 {
