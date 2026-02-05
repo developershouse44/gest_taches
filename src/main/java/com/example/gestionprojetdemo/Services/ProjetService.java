@@ -26,4 +26,9 @@ public List<Projet> GetAll()
 {
     return projetRepository.findAll();
 }
+public Projet GetprojetById(long id)
+{
+    return projetRepository.findById(id)
+            .orElseThrow(() -> new RuntimeException("Project not found"));
+}
 }

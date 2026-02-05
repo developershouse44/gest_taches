@@ -25,4 +25,11 @@ import java.util.List;
         public List<Projet> getAllProjets() {
             return projetService.GetAll();
         }
+
+
+        @GetMapping("Getprojet/{id}")
+    public Projet Getprojet(@PathVariable long id)
+        {
+            return projetService.GetprojetById(id);
+        }
     }
