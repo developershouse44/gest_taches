@@ -35,7 +35,7 @@ public class TaskController {
     public List<Task> getTasksByprojet(@PathVariable Long projet_id) {
         return taskServices.getTasksByProject(projet_id);
     }
-    @PutMapping("/tasks/{taskId}/statut")
+    @PutMapping("/{taskId}/statut")
     public Task changeStatut(@PathVariable long taskId, @RequestParam TaskStatut statut)
     {
         //houni bch n7ot fel parametre statut
